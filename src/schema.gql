@@ -1,0 +1,29 @@
+# ------------------------------------------------------
+# THIS FILE WAS AUTOMATICALLY GENERATED (DO NOT MODIFY)
+# ------------------------------------------------------
+
+type Board {
+  id: ID!
+  name: String!
+  columns: [KanbanColumn!]
+}
+
+type KanbanColumn {
+  id: ID!
+  name: String!
+  order: Float!
+  board: Board!
+  tasks: [Task!]
+}
+
+type Task {
+  id: ID!
+  title: String!
+  description: String
+  order: Float!
+  column: KanbanColumn!
+}
+
+type Query {
+  hello: String!
+}
